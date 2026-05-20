@@ -1,0 +1,5 @@
+- name: Deploy Nginx And Db
+  hosts: server.remote
+  become: true
+  roles:
+    - web_db_role

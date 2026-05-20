@@ -1,0 +1,7 @@
+app_port: 8080
+
+db_name: app-db
+db_user: appuser
+db_login_host: 127.0.0.1
+
+nginx_server_name: student14.cu.akhcheck.ru
